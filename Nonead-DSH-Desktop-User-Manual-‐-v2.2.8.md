@@ -1,6 +1,6 @@
 # Nonead DSH Desktop User Manual
 
-![NONEAD AI · Harness](assets/nonead-ai-harness.png)
+![NONEAD AI · Harness](https://www.nonead.com/software/ndsh-desktop/Nonead-DSH-Desktop-User-Manual/assets/nonead-ai-harness.png)
 
 > **User Manual · English Edition**
 > From installation to everyday use — how to work with it, where to look, and what to do when something goes wrong.
